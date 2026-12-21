@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "parking-management-system"
+version = "0.1.0"
+description = "Parking facility platform: spots, tickets, reservations, permits, payments, pricing, reporting and analytics (Python standard library only)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Ammar" }]
+dependencies = []
+
+[project.scripts]
+parking = "parking_system.cli:main"
+
+[tool.setuptools]
+packages = ["parking_system"]
