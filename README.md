@@ -101,3 +101,13 @@ and the data model. Runnable scripts live in [`examples/`](examples/).
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+---
+
+## 🖼️ Project Snapshot
+
+![Parking Management System cover](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=160&section=header&text=Parking%20Management&fontSize=38&fontColor=ffffff&animation=fadeIn)
+
+![Parking Management System repository card](https://github-readme-stats.vercel.app/api/pin/?username=marbdalftah72-spec&repo=parking-management-system&theme=tokyonight&hide_border=true)
+
+[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [💼 LinkedIn](https://www.linkedin.com/in/ammar-abdelfttah-4279b0325/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
